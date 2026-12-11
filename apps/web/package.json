@@ -11,14 +11,14 @@
     "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.sw.json"
   },
   "dependencies": {
-    "@fontsource/hanken-grotesk": "^5.3.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "@fontsource/hanken-grotesk": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-router": "^7.0.0",
     "recharts": "^2.12.7"
   },
   "devDependencies": {
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^5.2.0",
     "typescript": "^5.5.4",
